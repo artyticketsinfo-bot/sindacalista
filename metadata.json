@@ -1,0 +1,7 @@
+{
+  "name": "Gestione Sindacale - Union Management System",
+  "description": "A professional management platform for trade unions to manage members, legal cases, documents, and union-related activities with AI-powered document generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
